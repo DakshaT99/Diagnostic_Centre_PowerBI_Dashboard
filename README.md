@@ -6,3 +6,5 @@ To turn raw billing data from two diagnostic centres into an interactive Power B
 - Compare the performance of the two centres over time
 - Identify peak demand periods by weekday and hour to support staffing and scheduling decisions
 - Spot patterns in patient retention and revenue trends to inform operational planning
+# Dashboard
+<img width="620" height="317" alt="image" src="https://github.com/user-attachments/assets/653acf14-ca00-42c9-a999-5502fbd4b261" />
