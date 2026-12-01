@@ -75,3 +75,10 @@ Key questions the dashboard answers, and what the data shows:
 - Conditional formatting to highlight peak slots
 - Slicers for centre, month and quarter
 - Custom theme and background for a consistent layout
+
+# Visual Charts
+- **KPI cards:** revenue, average bill value, invoices, unique patients, repeat patient %
+- **Clustered column chart:** monthly revenue by centre
+- **Line chart:** average bill value trend by centre
+- **Matrix heatmaps:** revenue and invoices by weekday and hour, to spot peak slots
+- **Slicers:** centre, month and quarter for interactive filtering
