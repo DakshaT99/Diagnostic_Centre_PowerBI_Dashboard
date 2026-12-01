@@ -82,3 +82,16 @@ Key questions the dashboard answers, and what the data shows:
 - **Line chart:** average bill value trend by centre
 - **Matrix heatmaps:** revenue and invoices by weekday and hour, to spot peak slots
 - **Slicers:** centre, month and quarter for interactive filtering
+
+# Conclusion
+The dashboard turned raw billing data from two diagnostic centres into a clear view of revenue, patient behaviour and demand patterns.
+
+- **Performance:** ~₹7.9 lakh revenue from 606 invoices and 241 unique patients, with an average bill value of ~₹1.3K
+- **Retention:** a 31.54% repeat-patient rate shows a solid base of returning patients, with room to grow through follow-ups and health-check packages
+- **Demand pattern:** revenue and footfall are concentrated on Saturdays and between 9 AM and 1 PM, while afternoons and Sundays are underused
+- **Recommendations:**
+  - Align staffing and sample-collection capacity with the 9 AM to 1 PM peak
+  - Use promotions, home collection or reduced staffing to handle low-demand slots
+  - Introduce retention initiatives such as reminders and packages to lift the repeat-patient rate
+
+Overall, the dashboard gives management a single, filterable view to monitor performance by centre, month and quarter and to support data-driven scheduling and operational decisions.
