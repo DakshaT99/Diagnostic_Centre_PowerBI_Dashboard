@@ -47,3 +47,31 @@ Key questions the dashboard answers, and what the data shows:
 - Staff and sample-collection capacity can be concentrated in the 9 AM to 1 PM window, especially on Saturdays
 - Afternoon and Sunday slots are underused, so they are candidates for promotions, home collection or reduced staffing
 - A 31.5% repeat rate leaves room for retention efforts such as follow-up reminders or health-check packages
+
+# Key Power BI Functions & Techniques Used
+
+**DAX measures**
+- `SUM`, `COUNTROWS`, `DISTINCTCOUNT`: total revenue, total invoices and unique patients
+- `DIVIDE`: average bill value (revenue ÷ invoices) with safe divide-by-zero handling
+- `CALCULATE` with `FILTER`: repeat-patient count and filtered measures
+- `VAR` / `RETURN`: readable multi-step measures, such as repeat-patient %
+- `COUNTROWS(FILTER(...))`: patients with more than one visit
+- `FORMAT`, `HOUR`, `WEEKDAY`: weekday and hour fields for the heatmaps
+
+**Power Query**
+- Removing duplicates and blanks, fixing data types
+- Splitting date and time columns
+- Standardizing centre names
+- Creating weekday and hour columns
+
+**Data modelling**
+- Star schema linking Billing, Calendar, Centres and Slot_Master tables
+- One-to-many relationships on date, centre and time slot
+- Calendar table for month, quarter and weekday analysis
+
+**Visualization techniques**
+- KPI cards, clustered column and line charts
+- Matrix visuals as weekday-by-hour heatmaps
+- Conditional formatting to highlight peak slots
+- Slicers for centre, month and quarter
+- Custom theme and background for a consistent layout
