@@ -19,3 +19,31 @@ Raw billing data was cleaned and transformed in Power Query before modelling:
 - Created a Calendar table for month, quarter and weekday analysis
 - Linked Billing, Calendar, Centres and Slot_Master tables through a star-schema data model
 - Validated totals (revenue, invoice count, unique patients) against the source data
+
+# Data Analysis
+Key questions the dashboard answers, and what the data shows:
+
+**1. How much revenue is generated, and from how many patients?**
+- ~₹7.9 lakh total revenue from 606 invoices and 241 unique patients
+- Average bill value of ~₹1.3K
+- 31.54% of patients are repeat patients, which works as a retention indicator
+
+**2. Which days drive the business?**
+- Saturday is the busiest day, with ~₹1.82 lakh revenue (~23% of total) and 127 invoices
+- Saturday, Friday and Tuesday together generate ~58% of revenue
+- Sunday has almost no activity (1 invoice)
+
+**3. Which hours are the peak?**
+- 9 AM to 1 PM brings in ~66% of total revenue
+- Invoice volume peaks between 11 AM and 12 PM (94-96 invoices per hour)
+- 1 PM is the highest-revenue hour (~₹1.24 lakh) even though it has fewer invoices than 11 AM-12 PM, which suggests larger bills at that time
+- Demand drops after 2 PM and is minimal after 5 PM
+
+**4. How do the two centres compare?**
+- Monthly revenue and average bill value tracked side by side for Dar Al Shifa and Saifee Diagnostic (May to Oct 2026)
+- Average bill value ranges from roughly ₹900 to ₹1,700 across months, showing a mix or pricing shift worth investigating
+
+**Implications**
+- Staff and sample-collection capacity can be concentrated in the 9 AM to 1 PM window, especially on Saturdays
+- Afternoon and Sunday slots are underused, so they are candidates for promotions, home collection or reduced staffing
+- A 31.5% repeat rate leaves room for retention efforts such as follow-up reminders or health-check packages
