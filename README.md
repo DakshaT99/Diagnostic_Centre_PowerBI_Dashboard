@@ -9,6 +9,7 @@ To turn raw billing data from two diagnostic centres into an interactive Power B
 # Dashboard
 <img width="620" height="317" alt="image" src="https://github.com/user-attachments/assets/653acf14-ca00-42c9-a999-5502fbd4b261" />
 <img width="616" height="315" alt="image" src="https://github.com/user-attachments/assets/f29beb79-cc36-4a73-b191-00d9d6b06ded" />
+
 # Data Cleaning and Preparation
 Raw billing data was cleaned and transformed in Power Query before modelling:
 - Removed duplicate and blank invoice records
